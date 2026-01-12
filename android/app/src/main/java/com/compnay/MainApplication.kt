@@ -1,4 +1,4 @@
-package com.mobile
+package com.compnay
 
 import android.app.Application
 import com.facebook.react.PackageList
